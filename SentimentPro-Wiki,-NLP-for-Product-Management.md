@@ -38,7 +38,7 @@ https://github.com/rhyden-kx/SentimentPro/tree/main
 ## Best Practices 
 ### Try seeded LDA for topic modelling since for product management if you already have certain topics you want to classify reviews into
 ### Other libraries they can try (LDA, sentiment, GenAi)
-####Sentiment Analysis
+Sentiment Analysis
 1)NLTK
 2)TextBlob
 3)Bert
