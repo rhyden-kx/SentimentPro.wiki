@@ -38,12 +38,27 @@ https://github.com/rhyden-kx/SentimentPro/tree/main
 ## Best Practices 
 ### Try seeded LDA for topic modelling since for product management if you already have certain topics you want to classify reviews into
 ### Other libraries they can try (LDA, sentiment, GenAi)
+LDA
+- gensim
+- scikit-learn
+- Mallet
+- PyMC3
+- lda2vec
+
 Sentiment Analysis
-- 1)NLTK
-- 2)TextBlob
-- 3)Bert
-- 4)Flair
-- 5)PyTorch
+- NLTK
+- TextBlob
+- Bert
+- Flair
+- PyTorch
+
+GenAI
+- Bert
+- T5
+- OpenAI
+- BigGAN
+- h2oGPTe
+
 ## Displaying Data: Purposeful visualizations [Eg. Time series for trend analysis]
 ## Choosing interface software: Check what software your client has available eg. Tableau requires licensing
 ## Reference Links
