@@ -2,41 +2,41 @@
 ## Overview of NLP 
 ## Relevance of NLP in product management
 ## Common NLP tasks & Algo 
-## Preprocessing
-## Lemmatization
-## Stemming
-## Tokenization
+### Preprocessing
+### Lemmatization
+### Stemming
+### Tokenization
 ## Topic Modelling
-## LDA
-## LSA
+### LDA
+### LSA
 ## Sentiment classification
-## Supervised Models
-## Decision Tree
+### Supervised Models
+### Decision Tree
 ## Unsupervised Models
-## KNN?
+### KNN?
 ## Semi-Supervised Models
-## General case studies (brief) of how NLP used in real-world application in product management
-## Topic Modelling & it’s relation to product management
-## NPS Scoring & it’s relation to product management
+### General case studies (brief) of how NLP used in real-world application in product management
+### Topic Modelling & it’s relation to product management
+### NPS Scoring & it’s relation to product management
 ## Case Study: SentimentPro (Our Product)
-## Link to git & tech report
-## Project Objectives [BRD] 
-## Milestone plan/timeline + Task allocation (frontend does interface & dockerisation backend modeling) [look at BRD]
-## Data Gathering
-## Pre-Processing of Data
-## Training & Running models
-## LDA
-## Vader
+### Link to git & tech report
+### Project Objectives [BRD] 
+### Milestone plan/timeline + Task allocation (frontend does interface & dockerisation backend modeling) [look at BRD]
+### Data Gathering
+### Pre-Processing of Data
+### Training & Running models
+### LDA
+### Vader
 ## Outcomes & Results 
 ## How to visualize results?
-## Dashboard
-## Graphs
+### Dashboard
+### Graphs
 ## Testing & Evaluation
-## Accuracy of models
-## User feedback for interface [aiko]
+### Accuracy of models
+### User feedback for interface [aiko]
 ## Best Practices 
-## Try seeded LDA for topic modelling since for product management if you already have certain topics you want to classify reviews into
-## Other libraries they can try (LDA, sentiment, GenAi) 
+### Try seeded LDA for topic modelling since for product management if you already have certain topics you want to classify reviews into
+### Other libraries they can try (LDA, sentiment, GenAi) 
 ## Displaying Data: Purposeful visualizations [Eg. Time series for trend analysis]
 ## Choosing interface software: Check what software your client has available eg. Tableau requires licensing
 ## Reference Links
