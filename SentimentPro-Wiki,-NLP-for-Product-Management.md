@@ -20,6 +20,7 @@
 ### NPS Scoring & it’s relation to product management
 ## Case Study: SentimentPro (Our Product)
 ### Link to git & tech report
+https://github.com/rhyden-kx/SentimentPro/tree/main
 ### Project Objectives [BRD] 
 ### Milestone plan/timeline + Task allocation (frontend does interface & dockerisation backend modeling) [look at BRD]
 ### Data Gathering
