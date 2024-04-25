@@ -1,1 +1,296 @@
-Welcome to the SentimentPro wiki!
+# Natural Language Processing for Product Management
+## Overview of NLP 
+## Relevance of NLP in product management
+## Common Preprocessing Steps for NLP
+The following are a few common preprocessing steps done to data to prepare them for NLP. There are also code chunks taken from [(De Silva, 2023)](https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9) that can be applied to your own data for you to try out preprocessing. You can refer to [(De Silva, 2023)](https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9) for a more detailed explanation and even more preprocessing steps that have been left out here. 
+### Text Cleaning
+Converting text to lowercase since python is a case sensitive programing language:
+```
+df = df.applymap(lambda x: x.lower() if isinstance(x, str) else x)
+```
+
+Removing remove non-word and non-whitespace characters:
+```
+df = df.replace(to_replace=r'[^\w\s]', value='', regex=True)	
+```
+
+Removing digits:
+```
+df = df.replace(to_replace=r'\d', value='', regex=True)
+```
+### Tokenization
+Breaking down large blocks of text (paragraphs or sentences) into smaller units.
+<img width="998" alt="Screenshot 2024-04-26 at 1 22 36 AM 2" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/5f8b6a09-6c6e-4b67-b989-1dfa0befcd36">
+```
+import nltk
+from nltk.tokenize import word_tokenize
+
+df['Message'] = df['Message'].apply(word_tokenize)
+```
+
+### Lemmatization
+Removes inflection endings and return only the base/dictionary form of a word aka the ‘Lemma’.
+<img width="677" alt="Screenshot 2024-04-26 at 1 28 12 AM" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/6155d71d-84e8-4768-9d52-96ad4acb7771">
+```
+import nltk
+nltk.download('averaged_perceptron_tagger')
+import nltk
+nltk.download('wordnet')
+
+import nltk
+from nltk.stem import WordNetLemmatizer
+from nltk.corpus import wordnet
+import pandas as pd
+
+# initialize lemmatizer
+lemmatizer = WordNetLemmatizer()
+
+# define function to lemmatize tokens
+def lemmatize_tokens(tokens):
+    # convert POS tag to WordNet format
+    def get_wordnet_pos(word):
+        tag = nltk.pos_tag([word])[0][1][0].upper()
+        tag_dict = {"J": wordnet.ADJ,
+                    "N": wordnet.NOUN,
+                    "V": wordnet.VERB,
+                    "R": wordnet.ADV}
+        return tag_dict.get(tag, wordnet.NOUN)
+    
+    # lemmatize tokens
+    lemmas = [lemmatizer.lemmatize(token, get_wordnet_pos(token)) for token in tokens]
+    
+    # return lemmatized tokens as a list
+    return lemmas
+
+# apply lemmatization function to column of dataframe
+df['lemmatized_messages'] = df['Message'].apply(lemmatize_tokens)
+```
+
+### Stemming
+Obtaining the root form of a word by cutting off the ends.
+<img width="667" alt="Screenshot 2024-04-26 at 1 29 39 AM" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/ad3d8bf0-fb50-45fa-9a28-00c32e9db528">
+
+```
+import nltk
+from nltk.stem import PorterStemmer
+from nltk.tokenize import word_tokenize
+import pandas as pd
+
+# Initialize the Porter Stemmer
+stemmer = PorterStemmer()
+
+# Define a function to perform stemming on the 'text' column
+def stem_words(words):
+    return [stemmer.stem(word) for word in words]
+
+# Define a function to perform stemming on the 'text' column
+def stem_words(words):
+    return [stemmer.stem(word) for word in words]
+
+# Apply the function to the 'text' column and create a new column 'stemmed_text'
+df['stemmed_messages'] = df['Message'].apply(stem_words)
+```
+
+## Common NLP Techniques
+### Topic Modelling
+Overall Latent Semantic Analysis (LSA) focuses on uncovering the underlying relationships between words, while Latent Dirichlet Allocation (LDA) seeks to uncover the underlying topics in a corpus of text. Both are techniques for topic modelling but they rely on different underlying assumptions. 
+
+#### Latent Semantic Analysis (LSA)
+Underlying assumption: Words with similar meanings will appear in similar documents.
+LSA creates a word-document matrix by creating a word count matrix where rows represent unique words and columns represent documents. Singular Value Decomposition (SVD) to reduce the dimensionality of the term-document matrix and is based on the assumption that words with similar meanings will appear in similar documents. Document similarity is then measured using Cosine similarity, calculating the cosine of the angle between document vectors. A value close to 1 indicates high similarity in terms of word usage while a value near 0 indicates large differences. 
+
+#### Latent Dirichlet Allocation (LDA)
+Underlying assumption: Documents consist of words that assist in identifying topics.
+LDA functions as a Bayesian network, indicating it operates as a generative statistical model assuming that documents consist of words that assist in identifying topics. Consequently, documents are associated with a collection of topics through the allocation of each word in the document to distinct topics. This approach disregards the sequence of words within a document, treating them as an unordered set of words, a bag of words.
+
+Let's try applying both of these techniques to the same set of data. The following code is taken from [Pykes (2023)](https://www.datacamp.com/tutorial/what-is-topic-modeling) which you can refer for a more detailed explanation. 
+
+Creating a corpus:
+```
+# Creating example documents
+doc_1 = "A whopping 96.5 percent of water on Earth is in our oceans, covering 71 percent of the surface of our planet. And at any given time, about 0.001 percent is floating above us in the atmosphere. If all of that water fell as rain at once, the whole planet would get about 1 inch of rain."
+
+doc_2 = "One-third of your life is spent sleeping. Sleeping 7-9 hours each night should help your body heal itself, activate the immune system, and give your heart a break. Beyond that--sleep experts are still trying to learn more about what happens once we fall asleep."
+
+doc_3 = "A newborn baby is 78 percent water. Adults are 55-60 percent water. Water is involved in just about everything our body does."
+
+doc_4 = "While still in high school, a student went 264.4 hours without sleep, for which he won first place in the 10th Annual Great San Diego Science Fair in 1964."
+
+doc_5 = "We experience water in all three states: solid ice, liquid water, and gas water vapor."
+
+# Create corpus
+corpus = [doc_1, doc_2, doc_3, doc_4, doc_5]
+```
+
+Preprocessing Steps:
+```
+# Code source: https://www.analyticsvidhya.com/blog/2016/08/beginners-guide-to-topic-modeling-in-python/
+
+import string
+import nltk
+nltk.download('stopwords')
+nltk.download('wordnet')  
+nltk.download('omw-1.4')  
+from nltk.corpus import stopwords
+from nltk.stem.wordnet import WordNetLemmatizer
+
+# remove stopwords, punctuation, and normalize the corpus
+stop = set(stopwords.words('english'))
+exclude = set(string.punctuation)
+lemma = WordNetLemmatizer()
+
+def clean(doc):
+    stop_free = " ".join([i for i in doc.lower().split() if i not in stop])
+    punc_free = "".join(ch for ch in stop_free if ch not in exclude)
+    normalized = " ".join(lemma.lemmatize(word) for word in punc_free.split())
+    return normalized
+
+clean_corpus = [clean(doc).split() for doc in corpus]
+```
+
+Importing gensim:
+```
+from gensim import corpora
+
+# Creating document-term matrix 
+dictionary = corpora.Dictionary(clean_corpus)
+doc_term_matrix = [dictionary.doc2bow(doc) for doc in clean_corpus]
+```
+
+LSA 
+```
+from gensim.models import LsiModel
+
+# LSA model
+lsa = LsiModel(doc_term_matrix, num_topics=3, id2word = dictionary)
+
+# LSA model
+print(lsa.print_topics(num_topics=3, num_words=3))
+
+"""
+[
+(0, '0.555*"water" + 0.489*"percent" + 0.239*"planet"'), 
+(1, '0.361*"sleeping" + 0.215*"hour" + 0.215*"still"'), 
+(2, '-0.562*"water" + 0.231*"rain" + 0.231*"planet"')
+]
+"""
+```
+
+LDA:
+```
+from gensim.models import LdaModel
+
+# LDA model
+lda = LdaModel(doc_term_matrix, num_topics=3, id2word = dictionary)
+
+# Results
+print(lda.print_topics(num_topics=3, num_words=3))
+
+"""
+[
+(0, '0.071*"water" + 0.025*"state" + 0.025*"three"'), 
+(1, '0.030*"still" + 0.028*"hour" + 0.026*"sleeping"'), 
+(2, '0.073*"percent" + 0.069*"water" + 0.031*"rain"')
+]
+"""
+```
+
+
+
+
+### Sentiment classification
+#### Supervised Models: Decision Tree
+#### Unsupervised Models: KNN?
+#### Semi-Supervised Models: ??
+
+### General case studies (brief) of how NLP used in real-world application in product management
+### Topic Modelling & it’s relation to product management
+### NPS Scoring & it’s relation to product management
+## Case Study: SentimentPro (Our Product)
+### Link to git & tech report
+https://github.com/rhyden-kx/SentimentPro/tree/main
+### Project Objectives [BRD] 
+### Milestone plan/timeline + Task allocation (frontend does interface & dockerisation backend modeling) [look at BRD]
+### Data Gathering
+### Pre-Processing of Data
+### Training & Running models
+### LDA
+### Vader
+## Outcomes & Results 
+## How to visualize results?
+### Dashboard
+### Graphs
+After reaching the dashboard page, you may interact with the various data visualization available.
+You may zoom in by dragging a portion of the plotly graphs. 
+Refer to https://plotly.com/chart-studio-help/zoom-pan-hover-controls/ for more information.
+
+### NPS analysis Graph
+
+The default Net Promoter Score Analysis bar graph shows NPS for the top 10 topics identified through Topic Modeling over the date range of the entire dataset. 
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/nps%20bar%20graph%20annotated.jpg)
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/reviews%20table%20annotated.jpg)
+1. Click on the date range bar to choose your date range of interest.
+2. Select the bar of the topic you are interested in for a graph that further breaks down into NPS for subtopics below. 
+3. Click on the tabs above for breakdown of topics based on their respective NPS categories – Promoter, Detractor and Passive. 
+4. Select a topic from the dropdown to view individual reviews for that topic.
+
+### Trends in Review
+
+The default Trends in Review time series graph displays the trends of the top 10 topics over the date range of the entire dataset. 
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/trends%20in%20review%20annotated.jpg)
+There are also the insights per subtopic generated by generative AI. 
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/insights%20table%20annotated.jpg)
+1. Click on the dates bar to filter your date range of interest
+2. Select topic from dropdown bar to display the trends of subtopics.
+3. Key in keywords in the search field for relevant issues and insights of interest. 
+
+### Review rater
+
+Review rater has two input options. 
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/review%20rater%20annotated.jpg)
+* Upload a csv file
+* Type in review in textbox
+
+1. Insert your review data
+2. Click the analyze button to generate real time ratings of the reviews. 
+
+## Testing & Evaluation
+### Accuracy of models
+### User feedback for interface [aiko]
+## Best Practices 
+### Try seeded LDA for topic modelling since for product management if you already have certain topics you want to classify reviews into
+### Other libraries they can try (LDA, sentiment, GenAi)
+LDA
+- gensim
+- scikit-learn
+- Mallet
+- PyMC3
+- lda2vec
+
+Sentiment Analysis
+- NLTK
+- TextBlob
+- Bert
+- Flair
+- PyTorch
+
+GenAI
+- Bert
+- T5
+- OpenAI
+- BigGAN
+- h2oGPTe
+
+## Displaying Data: Purposeful visualizations [Eg. Time series for trend analysis]
+## Choosing interface software
+Check with your client for their preferred data visualization tools. Some commonly used interface today includes Tableau and Power BI.
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/dashboards%20tools.png)
+
+Each of these dashboard tools have different pros and cons to consider, based on prices, database support capabilities, data visualization capabilities, ease of use and requirement of coding knowledge.
+
+If the sensitive and private data is of concern, you can consider building a custom dashboard with authentication and encryption implemented.
+
+## Reference Links
+De Silva, M. (2023, August 29). Preprocessing steps for Natural Language Processing (NLP): A beginner’s guide. Medium. https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9 
+
+Pykes, K. (2023, October 19). What is Topic Modeling? An Introduction With Examples. Datacamp. https://www.datacamp.com/tutorial/what-is-topic-modeling
