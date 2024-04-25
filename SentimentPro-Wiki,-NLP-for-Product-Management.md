@@ -21,6 +21,7 @@ df = df.replace(to_replace=r'\d', value='', regex=True)
 ```
 ### Tokenization
 Breaking down large blocks of text (paragraphs or sentences) into smaller units.
+<img width="998" alt="Screenshot 2024-04-26 at 1 22 36 AM 2" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/5f8b6a09-6c6e-4b67-b989-1dfa0befcd36">
 ```
 import nltk
 from nltk.tokenize import word_tokenize
