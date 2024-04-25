@@ -2,7 +2,7 @@
 ## Overview of NLP 
 ## Relevance of NLP in product management
 ## Common Preprocessing Steps for NLP
-The following are a few common preprocessing steps done to data to prepare them for NLP. There are also code chunks that can be applied to your own data for you to try out preprocessing. 
+The following are a few common preprocessing steps done to data to prepare them for NLP. There are also code chunks taken from [(De Silva, 2023)](https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9) that can be applied to your own data for you to try out preprocessing. You can refer to [(De Silva, 2023)](https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9) for a more detailed explanation and even more preprocessing steps that have been left out here. 
 ### Text Cleaning
 Converting text to lowercase since python is a case sensitive programing language:
 ```
