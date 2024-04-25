@@ -258,7 +258,6 @@ Review rater has two input options.
 ### Accuracy of models
 ### User feedback for interface [aiko]
 ## Best Practices 
-### Try seeded LDA for topic modelling since for product management if you already have certain topics you want to classify reviews into
 ### Other libraries they can try (LDA, sentiment, GenAi)
 LDA
 - gensim
@@ -281,6 +280,9 @@ GenAI
 - BigGAN
 - h2oGPTe
 
+## Seeded LDA
+You can also exploring seeding your LDA, to turn from a unsupervised method to semi-supervised. You can refer to an article by [Vanguarde (2022)](https://www.kaggle.com/code/vanguarde/guided-lda-light-eda-semi-supervised-tm#Table-of-Content) for a detailed tutorial with code examples. 
+
 ## Displaying Data: Purposeful visualizations [Eg. Time series for trend analysis]
 ## Choosing interface software
 Check with your client for their preferred data visualization tools. Some commonly used interface today includes Tableau and Power BI.
@@ -294,3 +296,5 @@ If the sensitive and private data is of concern, you can consider building a cus
 De Silva, M. (2023, August 29). Preprocessing steps for Natural Language Processing (NLP): A beginner’s guide. Medium. https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9 
 
 Pykes, K. (2023, October 19). What is Topic Modeling? An Introduction With Examples. Datacamp. https://www.datacamp.com/tutorial/what-is-topic-modeling
+
+Vanguarde. (2022, February 14). Guided LDA. Light EDA + Semi-supervised TM. Kaggle. https://www.kaggle.com/code/vanguarde/guided-lda-light-eda-semi-supervised-tm#4.-Modeling
