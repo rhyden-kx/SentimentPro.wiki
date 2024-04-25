@@ -34,9 +34,9 @@ https://github.com/rhyden-kx/SentimentPro/tree/main
 ### Graphs
 After reaching the dashboard page, you may interact with the various data visualization available.
 **NPS analysis Graph**
-![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/nps%20bar%20graph.png)
-The default Net Promoter Score Analysis bar graph shows NPS for the top 10 topics identified through Topic Modelling over the date range of the entire dataset. 
+The default Net Promoter Score Analysis bar graph shows NPS for the top 10 topics identified through Topic Modeling over the date range of the entire dataset. 
 ![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/nps%20bar%20graph%20annotated.jpg)
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/reviews%20table%20annotated.jpg)
 1. Click on the date range bar to choose your date range of interest.
 2. Select the bar of the topic you are interested in for a graph that further breaks down into NPS for subtopics below. 
 3. Click on the tabs above for breakdown of topics based on their respective NPS categories – Promoter, Detractor and Passive. 
