@@ -67,6 +67,28 @@ df['lemmatized_messages'] = df['Message'].apply(lemmatize_tokens)
 ```
 
 ### Stemming
+Obtaining the root form of a word by cutting off the ends.
+```
+import nltk
+from nltk.stem import PorterStemmer
+from nltk.tokenize import word_tokenize
+import pandas as pd
+
+# Initialize the Porter Stemmer
+stemmer = PorterStemmer()
+
+# Define a function to perform stemming on the 'text' column
+def stem_words(words):
+    return [stemmer.stem(word) for word in words]
+
+# Define a function to perform stemming on the 'text' column
+def stem_words(words):
+    return [stemmer.stem(word) for word in words]
+
+# Apply the function to the 'text' column and create a new column 'stemmed_text'
+df['stemmed_messages'] = df['Message'].apply(stem_words)
+```
+
 
 ## Topic Modelling
 ### LDA
