@@ -93,8 +93,45 @@ df['stemmed_messages'] = df['Message'].apply(stem_words)
 
 ## Common NLP Techniques
 ### Topic Modelling
-#### Latent Semantic Analysis (LSA) 
+Overall Latent Semantic Analysis (LSA) focuses on uncovering the underlying relationships between words, while Latent Dirichlet Allocation (LDA) seeks to uncover the underlying topics in a corpus of text. Both are techniques for topic modelling but they rely on different underlying assumptions. 
+
+#### Latent Semantic Analysis (LSA)
+Underlying assumption: Words with similar meanings will appear in similar documents.
+LSA creates a word-document matrix by creating a word count matrix where rows represent unique words and columns represent documents. Singular Value Decomposition (SVD) to reduce the dimensionality of the term-document matrix and is based on the assumption that words with similar meanings will appear in similar documents. Document similarity is then measured using Cosine similarity, calculating the cosine of the angle between document vectors. A value close to 1 indicates high similarity in terms of word usage while a value near 0 indicates large differences. 
+
+
+```
+from gensim import corpora
+
+# Creating document-term matrix 
+dictionary = corpora.Dictionary(clean_corpus)
+doc_term_matrix = [dictionary.doc2bow(doc) for doc in clean_corpus]
+```
+```
+from gensim.models import LsiModel
+
+# LSA model
+lsa = LsiModel(doc_term_matrix, num_topics=3, id2word = dictionary)
+
+# LSA model
+print(lsa.print_topics(num_topics=3, num_words=3))
+
+"""
+[
+(0, '0.555*"water" + 0.489*"percent" + 0.239*"planet"'), 
+(1, '0.361*"sleeping" + 0.215*"hour" + 0.215*"still"'), 
+(2, '-0.562*"water" + 0.231*"rain" + 0.231*"planet"')
+]
+"""
+```
+
 #### Latent Dirichlet Allocation (LDA)
+Underlying assumption: Documents consist of words that assist in identifying topics.
+LDA functions as a Bayesian network, indicating it operates as a generative statistical model assuming that documents consist of words that assist in identifying topics. Consequently, documents are associated with a collection of topics through the allocation of each word in the document to distinct topics. This approach disregards the sequence of words within a document, treating them as an unordered set of words, a bag of words.
+
+Let's try apply both of this to the same set of data, you can refer to an article written by Pykes (2023), https://www.datacamp.com/tutorial/what-is-topic-modeling 
+
+
 
 ### Sentiment classification
 #### Supervised Models: Decision Tree
