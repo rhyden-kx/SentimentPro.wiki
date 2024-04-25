@@ -103,7 +103,7 @@ LSA creates a word-document matrix by creating a word count matrix where rows re
 Underlying assumption: Documents consist of words that assist in identifying topics.
 LDA functions as a Bayesian network, indicating it operates as a generative statistical model assuming that documents consist of words that assist in identifying topics. Consequently, documents are associated with a collection of topics through the allocation of each word in the document to distinct topics. This approach disregards the sequence of words within a document, treating them as an unordered set of words, a bag of words.
 
-Let's try applying both of these techniques to the same set of data. The following code is taken from [Pykes (2023)] (https://www.datacamp.com/tutorial/what-is-topic-modeling) which you can refer for a more detailed explanation. 
+Let's try applying both of these techniques to the same set of data. The following code is taken from [Pykes (2023)](https://www.datacamp.com/tutorial/what-is-topic-modeling) which you can refer for a more detailed explanation. 
 
 Creating a corpus:
 ```
