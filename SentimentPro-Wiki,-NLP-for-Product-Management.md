@@ -60,5 +60,12 @@ GenAI
 - h2oGPTe
 
 ## Displaying Data: Purposeful visualizations [Eg. Time series for trend analysis]
-## Choosing interface software: Check what software your client has available eg. Tableau requires licensing
+## Choosing interface software
+Check with your client for their preferred data visualization tools. Some commonly used interface today includes Tableau and Power BI.
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/dashboards%20tools.png)
+
+Each of these dashboard tools have different pros and cons to consider, based on prices, database support capabilities, data visualization capabilities, ease of use and requirement of coding knowledge.
+
+If the sensitive and private data is of concern, you can consider building a custom dashboard with authentication and encryption implemented.
+
 ## Reference Links
