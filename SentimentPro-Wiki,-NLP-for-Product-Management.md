@@ -3,7 +3,7 @@
 ## Relevance of NLP in product management
 ## Common Preprocessing Steps for NLP
 The following are a few common preprocessing steps done to data to prepare them for NLP. There are also code chunks that can be applied to your own data for you to try out preprocessing. 
-#### Text Cleaning
+### Text Cleaning
 Converting text to lowercase since python is a case sensitive programing language:
 ```
 df = df.applymap(lambda x: x.lower() if isinstance(x, str) else x)
@@ -91,16 +91,17 @@ def stem_words(words):
 df['stemmed_messages'] = df['Message'].apply(stem_words)
 ```
 
-
-## NLP Techniques
+## Common NLP Techniques
 ### Latent Semantic Analysis (LSA) 
 ### Latent Dirichlet Allocation (LDA)
-## Sentiment classification
-### Supervised Models
-### Decision Tree
-## Unsupervised Models
-### KNN?
-## Semi-Supervised Models
+
+### Sentiment classification
+#### Supervised Models: Decision Tree
+
+#### Unsupervised Models: KNN?
+
+#### Semi-Supervised Models: ??
+
 ### General case studies (brief) of how NLP used in real-world application in product management
 ### Topic Modelling & it’s relation to product management
 ### NPS Scoring & it’s relation to product management
