@@ -291,3 +291,7 @@ Each of these dashboard tools have different pros and cons to consider, based on
 If the sensitive and private data is of concern, you can consider building a custom dashboard with authentication and encryption implemented.
 
 ## Reference Links
+De Silva, M. (2023, August 29). Preprocessing steps for Natural Language Processing (NLP): A beginner’s guide. Medium. https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9 
+
+Pykes, K. (2023, October 19). What is Topic Modeling? An Introduction With Examples. Datacamp. https://www.datacamp.com/tutorial/what-is-topic-modeling
+
