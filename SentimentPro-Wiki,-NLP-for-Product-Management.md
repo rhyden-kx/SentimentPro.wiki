@@ -3,7 +3,7 @@
 ## Relevance of NLP in product management
 ## Common NLP tasks & Algo 
 ### Preprocessing
-The following are a few common preprocessing steps done to raw data to prepare them for NLP. 
+The following are a few common preprocessing steps done to data to prepare them for NLP. 
 ### Text Cleaning
 Converting text to lowercase since python is a case sensitive programing language:
 ```
@@ -19,8 +19,53 @@ Removing digits:
 ```
 df = df.replace(to_replace=r'\d', value='', regex=True)
 ```
+### Tokenization
+Breaking down large blocks of text (paragraphs or sentences) into smaller units.
+```
+import nltk
+from nltk.tokenize import word_tokenize
+
+df['Message'] = df['Message'].apply(word_tokenize)
+```
 
 ### Lemmatization
+Removes inflection endings and return only the base/dictionary form of a word aka the ‘Lemma’.
+
+```
+import nltk
+nltk.download('averaged_perceptron_tagger')
+import nltk
+nltk.download('wordnet')
+
+import nltk
+from nltk.stem import WordNetLemmatizer
+from nltk.corpus import wordnet
+import pandas as pd
+
+# initialize lemmatizer
+lemmatizer = WordNetLemmatizer()
+
+# define function to lemmatize tokens
+def lemmatize_tokens(tokens):
+    # convert POS tag to WordNet format
+    def get_wordnet_pos(word):
+        tag = nltk.pos_tag([word])[0][1][0].upper()
+        tag_dict = {"J": wordnet.ADJ,
+                    "N": wordnet.NOUN,
+                    "V": wordnet.VERB,
+                    "R": wordnet.ADV}
+        return tag_dict.get(tag, wordnet.NOUN)
+    
+    # lemmatize tokens
+    lemmas = [lemmatizer.lemmatize(token, get_wordnet_pos(token)) for token in tokens]
+    
+    # return lemmatized tokens as a list
+    return lemmas
+
+# apply lemmatization function to column of dataframe
+df['lemmatized_messages'] = df['Message'].apply(lemmatize_tokens)
+```
+
 ### Stemming
 
 ## Topic Modelling
