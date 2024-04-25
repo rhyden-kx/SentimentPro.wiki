@@ -31,7 +31,7 @@ df['Message'] = df['Message'].apply(word_tokenize)
 
 ### Lemmatization
 Removes inflection endings and return only the base/dictionary form of a word aka the ‘Lemma’.
-
+<img width="677" alt="Screenshot 2024-04-26 at 1 28 12 AM" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/6155d71d-84e8-4768-9d52-96ad4acb7771">
 ```
 import nltk
 nltk.download('averaged_perceptron_tagger')
