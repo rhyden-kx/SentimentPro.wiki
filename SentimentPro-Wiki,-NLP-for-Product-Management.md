@@ -69,6 +69,8 @@ df['lemmatized_messages'] = df['Message'].apply(lemmatize_tokens)
 
 ### Stemming
 Obtaining the root form of a word by cutting off the ends.
+<img width="667" alt="Screenshot 2024-04-26 at 1 29 39 AM" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/ad3d8bf0-fb50-45fa-9a28-00c32e9db528">
+
 ```
 import nltk
 from nltk.stem import PorterStemmer
