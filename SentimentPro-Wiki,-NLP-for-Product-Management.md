@@ -3,9 +3,26 @@
 ## Relevance of NLP in product management
 ## Common NLP tasks & Algo 
 ### Preprocessing
+The following are a few common preprocessing steps done to raw data to prepare them for NLP. 
+### Text Cleaning
+Converting text to lowercase since python is a case sensitive programing language:
+```
+df = df.applymap(lambda x: x.lower() if isinstance(x, str) else x)
+```
+
+Removing remove non-word and non-whitespace characters:
+```
+df = df.replace(to_replace=r'[^\w\s]', value='', regex=True)	
+```
+
+Removing digits:
+```
+df = df.replace(to_replace=r'\d', value='', regex=True)
+```
+
 ### Lemmatization
 ### Stemming
-### Tokenization
+
 ## Topic Modelling
 ### LDA
 ### LSA
