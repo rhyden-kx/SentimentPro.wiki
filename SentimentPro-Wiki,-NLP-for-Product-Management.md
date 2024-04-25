@@ -3,7 +3,7 @@
 ## Relevance of NLP in product management
 ## Common Preprocessing Steps for NLP
 The following are a few common preprocessing steps done to data to prepare them for NLP. There are also code chunks that can be applied to your own data for you to try out preprocessing. 
-### Text Cleaning
+#### Text Cleaning
 Converting text to lowercase since python is a case sensitive programing language:
 ```
 df = df.applymap(lambda x: x.lower() if isinstance(x, str) else x)
