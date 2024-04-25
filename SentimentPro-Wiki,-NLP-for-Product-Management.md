@@ -92,14 +92,13 @@ df['stemmed_messages'] = df['Message'].apply(stem_words)
 ```
 
 ## Common NLP Techniques
-### Latent Semantic Analysis (LSA) 
-### Latent Dirichlet Allocation (LDA)
+### Topic Modelling
+#### Latent Semantic Analysis (LSA) 
+#### Latent Dirichlet Allocation (LDA)
 
 ### Sentiment classification
 #### Supervised Models: Decision Tree
-
 #### Unsupervised Models: KNN?
-
 #### Semi-Supervised Models: ??
 
 ### General case studies (brief) of how NLP used in real-world application in product management
