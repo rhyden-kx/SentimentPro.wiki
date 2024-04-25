@@ -129,7 +129,7 @@ print(lsa.print_topics(num_topics=3, num_words=3))
 Underlying assumption: Documents consist of words that assist in identifying topics.
 LDA functions as a Bayesian network, indicating it operates as a generative statistical model assuming that documents consist of words that assist in identifying topics. Consequently, documents are associated with a collection of topics through the allocation of each word in the document to distinct topics. This approach disregards the sequence of words within a document, treating them as an unordered set of words, a bag of words.
 
-Let's try apply both of this to the same set of data, you can refer to an article written by Pykes (2023), https://www.datacamp.com/tutorial/what-is-topic-modeling 
+Let's try apply both of this to the same set of data, you can refer to an article written by [Pykes (2023)](https://www.datacamp.com/tutorial/what-is-topic-modeling)
 
 
 
