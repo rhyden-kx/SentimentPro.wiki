@@ -281,7 +281,7 @@ GenAI
 - h2oGPTe
 
 ## Seeded LDA
-You can also exploring seeding your LDA, to turn from a unsupervised method to semi-supervised. You can refer to an article by [Vanguarde (2022)](https://www.kaggle.com/code/vanguarde/guided-lda-light-eda-semi-supervised-tm#Table-of-Content) for a detailed tutorial with code examples. 
+You can also exploring seeding your LDA model, to turn fully-unsupervized training method into a semi-supervized training method. To do so topics are predefined with a few "seed" words. You may refer to an article by [Vanguarde (2022)](https://www.kaggle.com/code/vanguarde/guided-lda-light-eda-semi-supervised-tm#Table-of-Content) for a detailed tutorial with code examples.
 
 ## Displaying Data: Purposeful visualizations [Eg. Time series for trend analysis]
 ## Choosing interface software
