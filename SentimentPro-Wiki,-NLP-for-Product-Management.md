@@ -99,7 +99,56 @@ Overall Latent Semantic Analysis (LSA) focuses on uncovering the underlying rela
 Underlying assumption: Words with similar meanings will appear in similar documents.
 LSA creates a word-document matrix by creating a word count matrix where rows represent unique words and columns represent documents. Singular Value Decomposition (SVD) to reduce the dimensionality of the term-document matrix and is based on the assumption that words with similar meanings will appear in similar documents. Document similarity is then measured using Cosine similarity, calculating the cosine of the angle between document vectors. A value close to 1 indicates high similarity in terms of word usage while a value near 0 indicates large differences. 
 
+#### Latent Dirichlet Allocation (LDA)
+Underlying assumption: Documents consist of words that assist in identifying topics.
+LDA functions as a Bayesian network, indicating it operates as a generative statistical model assuming that documents consist of words that assist in identifying topics. Consequently, documents are associated with a collection of topics through the allocation of each word in the document to distinct topics. This approach disregards the sequence of words within a document, treating them as an unordered set of words, a bag of words.
 
+Let's try applying both of these techniques to the same set of data, you can refer to an article written by [Pykes (2023)](https://www.datacamp.com/tutorial/what-is-topic-modeling)
+
+Creating a corpus:
+```
+# Creating example documents
+doc_1 = "A whopping 96.5 percent of water on Earth is in our oceans, covering 71 percent of the surface of our planet. And at any given time, about 0.001 percent is floating above us in the atmosphere. If all of that water fell as rain at once, the whole planet would get about 1 inch of rain."
+
+doc_2 = "One-third of your life is spent sleeping. Sleeping 7-9 hours each night should help your body heal itself, activate the immune system, and give your heart a break. Beyond that--sleep experts are still trying to learn more about what happens once we fall asleep."
+
+doc_3 = "A newborn baby is 78 percent water. Adults are 55-60 percent water. Water is involved in just about everything our body does."
+
+doc_4 = "While still in high school, a student went 264.4 hours without sleep, for which he won first place in the 10th Annual Great San Diego Science Fair in 1964."
+
+doc_5 = "We experience water in all three states: solid ice, liquid water, and gas water vapor."
+
+# Create corpus
+corpus = [doc_1, doc_2, doc_3, doc_4, doc_5]
+```
+
+Preprocessing Steps:
+```
+# Code source: https://www.analyticsvidhya.com/blog/2016/08/beginners-guide-to-topic-modeling-in-python/
+
+import string
+import nltk
+nltk.download('stopwords')
+nltk.download('wordnet')  
+nltk.download('omw-1.4')  
+from nltk.corpus import stopwords
+from nltk.stem.wordnet import WordNetLemmatizer
+
+# remove stopwords, punctuation, and normalize the corpus
+stop = set(stopwords.words('english'))
+exclude = set(string.punctuation)
+lemma = WordNetLemmatizer()
+
+def clean(doc):
+    stop_free = " ".join([i for i in doc.lower().split() if i not in stop])
+    punc_free = "".join(ch for ch in stop_free if ch not in exclude)
+    normalized = " ".join(lemma.lemmatize(word) for word in punc_free.split())
+    return normalized
+
+clean_corpus = [clean(doc).split() for doc in corpus]
+```
+
+Importing gensim:
 ```
 from gensim import corpora
 
@@ -107,6 +156,8 @@ from gensim import corpora
 dictionary = corpora.Dictionary(clean_corpus)
 doc_term_matrix = [dictionary.doc2bow(doc) for doc in clean_corpus]
 ```
+
+LSA 
 ```
 from gensim.models import LsiModel
 
@@ -125,11 +176,25 @@ print(lsa.print_topics(num_topics=3, num_words=3))
 """
 ```
 
-#### Latent Dirichlet Allocation (LDA)
-Underlying assumption: Documents consist of words that assist in identifying topics.
-LDA functions as a Bayesian network, indicating it operates as a generative statistical model assuming that documents consist of words that assist in identifying topics. Consequently, documents are associated with a collection of topics through the allocation of each word in the document to distinct topics. This approach disregards the sequence of words within a document, treating them as an unordered set of words, a bag of words.
+LDA:
+```
+from gensim.models import LdaModel
 
-Let's try apply both of this to the same set of data, you can refer to an article written by [Pykes (2023)](https://www.datacamp.com/tutorial/what-is-topic-modeling)
+# LDA model
+lda = LdaModel(doc_term_matrix, num_topics=3, id2word = dictionary)
+
+# Results
+print(lda.print_topics(num_topics=3, num_words=3))
+
+"""
+[
+(0, '0.071*"water" + 0.025*"state" + 0.025*"three"'), 
+(1, '0.030*"still" + 0.028*"hour" + 0.026*"sleeping"'), 
+(2, '0.073*"percent" + 0.069*"water" + 0.031*"rain"')
+]
+"""
+```
+
 
 
 
