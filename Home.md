@@ -259,6 +259,12 @@ By creating the dictionary and corpus, we transform the cleaned textual data int
 Our topic modelling model employed Latent Dirichlet Allocation (LDA) using the Mallet implementation, leveraging Gensim's wrapper package for efficient processing. After preprocessing the App Store review corpus, the model identified ten distinct topics. Each topic was labelled based on the dominant themes extracted, including 'App Responsiveness,' 'Money Growth (Interest Rates),' 'Customer Services,' and others. This analysis provided valuable insights into prevalent sentiments and themes expressed by users, empowering strategic decision-making for app developers and stakeholders within GXS Bank. The model's output serves as a foundation for understanding customer feedback trends, guiding product improvements, and enhancing overall user experience.
 
 ### Vader
+The model we employed for sentiment analysis of the reviews is VADER (Valence Aware Dictionary and sEntiment Reasoner), a lexicon and rule-based sentiment analysis model. VADER has a dictionary of tokens with a tagged score based on its polarity and intensity. As a rule-based model, it also accounts for grammatical and syntactical rules and can capture degree modifiers that can impact the overall sentiment. 
+By passing our processed reviews that have already been split into topics and subtopics, VADER returns a positive, negative, neutral and compound score.
+The positive, negative and neutral scores add up to 1 as they represent the ratio of the text that falls into that sentiment category. The compound score runs from -1 to 1 where -1 represents most negative sentiment and +1 represents most positive sentiment. 
+In order to obtain a Net Promoter Score(NPS) that runs from 0 to 10, we focused on the compound score and mapped it to the corresponding NPS by dividing the compound score into intervals of 2/11. With the mapped NPS, we then classified the reviews as either Promoters, Detractors or Passives. NPS of 0-6 are Detractors, 7-8 are Passives and 9-10 are Promoters.
+Overall NPS by topic or subtopic is  ((Promoter count-Detractor count) / Total count) x 100. With this score that ranges from -100 to +100, it provides an overview of the general sentiment on GXS Bank.
+
 ## Outcomes & Results 
 ## How to visualize results?
 ### Dashboard
