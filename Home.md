@@ -1,6 +1,16 @@
 # Natural Language Processing for Product Management
-## Overview of NLP 
+## Overview of NLP
+Natural Language processing refers to the process in which machines use rule-based or probabilistic approaches to machine learning to understand the human language ([Wikipedia](https://en.wikipedia.org/wiki/Natural_language_processing)).
+
+NLP has seen many developments in the last decade ([Khurana et al., 2022](https://doi.org/10.1007/s11042-022-13428-4)), allowing this process to be adopted for a variety of uses, including text summarization, speech recognition, and natural language generation. 
+
+One common usage of NLP and machine learning is for Sentiment Analysis, that is the ability for machines to gauge the feelings of a particular text. The task consists of training machine learning algorithms to understand the relationship of texts after being trained on large amounts of text-based data. 
 ## Relevance of NLP in product management
+There has been an exponential increase in the amount of data being stored, especially with regards to product management. Digitalization of product management has been pushed as a beneficial method of monitoring products to decrease complexities in organising and management ([Grigoryan et al., 2023](https://doi.org/10.1016/j.procir.2023.03.099)).
+
+Such movements have led to customer feedback being digitised, in the form of reviews. Reviews are commonplace in many distribution platforms, as a method for consumers to share their opinions about a particular product. Typically reviews include both text feedback, as well as a star rating (usually on a scale of 1-5), and are critical in tracking consumer needs and feelings. 
+
+Sentiment Analysis is thus largely beneficial in automating the analysis process of text-based reviews and providing summaries of the reviews as well as sentiment scores. Utilising the NLP methods mentioned earlier such as text summarization, product managers can harness machine learning to generate insight reports about their product given all the reviews, and thus make more data-driven decisions. Not only does this speed up the process, it also directly provides feedback to managers about their product without needing to trawl through large chunks of data.
 ## Common Preprocessing Steps for NLP
 The following are a few common preprocessing steps done to data to prepare them for NLP. There are also code chunks taken from [(De Silva, 2023)](https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9) that can be applied to your own data for you to try out preprocessing. You can refer to [(De Silva, 2023)](https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9) for a more detailed explanation and even more preprocessing steps that have been left out here. 
 ### Text Cleaning
