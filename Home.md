@@ -1,6 +1,6 @@
 # Natural Language Processing for Product Management
 ## Overview of NLP
-Natural Language processing refers to the process in which machines use rule-based or probabilistic approaches to machine learning to understand the human language ([Wikipedia](https://en.wikipedia.org/wiki/Natural_language_processing)).
+Natural Language processing refers to the combination of linguistics, statistics and machine learning models to enable computers to understand  human language and generate text and speech. ([IMB](https://www.ibm.com/topics/natural-language-processing)).
 
 NLP has seen many developments in the last decade ([Khurana et al., 2022](https://doi.org/10.1007/s11042-022-13428-4)), allowing this process to be adopted for a variety of uses, including text summarization, speech recognition, and natural language generation. 
 
