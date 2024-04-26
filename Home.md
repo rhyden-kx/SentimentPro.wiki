@@ -383,6 +383,8 @@ Grigoryan, K., Fichtler, T., Schreiner, N., Rabe, M., Panzner, M., Kühn, A., Du
 
 Khurana, D., Koli, A., Khatter, K., & Singh, S. (2022). Natural language processing: State of the art, current trends and challenges. Multimedia Tools and Applications, 82(3), 3713–3744. https://doi.org/10.1007/s11042-022-13428-4 
 
+IMB. (n.d.). What is natural language processing? IBM - United States. https://www.ibm.com/topics/natural-language-processing
+
 Kim, C. (2023, January 5). Unsupervised sentiment analyis with sentiwordnet and vader in python. Medium. https://medium.com/@chyun55555/unsupervised-sentiment-analyis-with-sentiwordnet-and-vader-in-python-a519660198be
 
 Pykes, K. (2023, October 19). What is Topic Modeling? An Introduction With Examples. Datacamp. https://www.datacamp.com/tutorial/what-is-topic-modeling
