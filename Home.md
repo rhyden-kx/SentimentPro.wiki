@@ -305,6 +305,10 @@ If the sensitive and private data is of concern, you can consider building a cus
 ## Reference Links
 De Silva, M. (2023, August 29). Preprocessing steps for Natural Language Processing (NLP): A beginner’s guide. Medium. https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9 
 
+Grigoryan, K., Fichtler, T., Schreiner, N., Rabe, M., Panzner, M., Kühn, A., Dumitrescu, R., & Koldewey, C. (2023). Data-driven product management: A Practitioner-Driven Research Agenda. Procedia CIRP, 119, 290–295. https://doi.org/10.1016/j.procir.2023.03.099 
+
+Khurana, D., Koli, A., Khatter, K., & Singh, S. (2022). Natural language processing: State of the art, current trends and challenges. Multimedia Tools and Applications, 82(3), 3713–3744. https://doi.org/10.1007/s11042-022-13428-4 
+
 Pykes, K. (2023, October 19). What is Topic Modeling? An Introduction With Examples. Datacamp. https://www.datacamp.com/tutorial/what-is-topic-modeling
 
 Vanguarde. (2022, February 14). Guided LDA. Light EDA + Semi-supervised TM. Kaggle. https://www.kaggle.com/code/vanguarde/guided-lda-light-eda-semi-supervised-tm#4.-Modeling
