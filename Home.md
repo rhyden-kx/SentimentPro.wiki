@@ -232,7 +232,9 @@ Companies utilise NLP techniques to analyse the textual comments provided by cus
 NLP-powered systems integrate NPS feedback with other sources of customer feedback, such as social media mentions, reviews, and support tickets. By aggregating and consolidating diverse sources of customer feedback, product managers gain a holistic view of customer sentiment and preferences. This integrated approach allows for more comprehensive analysis and enables product managers to make informed decisions about product strategy and development.
 
 ## Case Study: SentimentPro (Our Product)
+
 <img width="354" alt="Screenshot 2024-04-26 at 6 57 15 PM" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/e6fe76f7-4eee-4a60-9d98-d4b00ae4f00b">
+
 ### Link to git & tech report
 https://github.com/rhyden-kx/SentimentPro/tree/main
 ### Project Objectives
