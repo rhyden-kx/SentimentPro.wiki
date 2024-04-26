@@ -272,7 +272,7 @@ The dashboard is divided into several sections for easy navigation and understan
 ### Graphs
 After reaching the dashboard page, you may interact with the various data visualization available.
 You may zoom in by dragging a portion of the plotly graphs. 
-Refer to [plotly](https://plotly.com/chart-studio-help/zoom-pan-hover-controls/) for more information.
+Refer to ([plotly](https://plotly.com/chart-studio-help/zoom-pan-hover-controls/)) for more information.
 
 ### NPS analysis Graph
 
