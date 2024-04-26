@@ -310,6 +310,8 @@ Review rater has two input options.
 
 1. In NLP, assessing the accuracy of topic modelling algorithms like Latent Dirichlet Allocation (LDA) is crucial for ensuring the quality of generated topics. One common method for evaluating LDA models is by calculating coherence scores. Coherence scores measure the degree of semantic coherence among the top words within each topic. A higher coherence score indicates that the words in a topic are more semantically related and thus, the topic is more interpretable. By leveraging coherence scores, NLP practitioners can quantitatively assess the performance of their LDA models and refine parameters for optimal topic extraction. This evaluation metric is particularly valuable for understanding the thematic coherence and interpretability of topics extracted from large textual datasets, aiding in tasks such as sentiment analysis
 
+2. To assess accuracy of our sentiment analysis, we compared the output of VADER with the original customer ratings. Every review has a star rating by the user that can range from 1 to 5. We took these ratings as the baseline to test the accuracy. The star ratings are mapped where 1-3 as Detractor, 4 as Passive and 5 as Promoter as we try to align it with the original NPS scale.  We defined accuracy to be the percentage of reviews whose star ratings match the sentiment produced using NPS. Based on this method, the accuracy we got was 64.1%.
+
 
 ### User feedback for interface
 
