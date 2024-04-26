@@ -231,8 +231,12 @@ NLP-powered systems integrate NPS feedback with other sources of customer feedba
 ## Case Study: SentimentPro (Our Product)
 ### Link to git & tech report
 https://github.com/rhyden-kx/SentimentPro/tree/main
-### Project Objectives [BRD] 
-### Milestone plan/timeline + Task allocation (frontend does interface & dockerisation backend modeling) [look at BRD]
+### Project Objectives
+* Objective 1: To evaluate customers’ sentiments towards GXS’ services and products for future development.
+* Objective 2: Comparing GXS service and product quality with other companies in the market. 
+* Objective 3: Assist end users in making data-driven decisions by providing actionable insights for specific users through the use of interactive visual elements like trend analysis charts. 
+### Milestone plan/timeline + Task allocation
+![Workflow table](https://github.com/rhyden-kx/SentimentPro/blob/main/Wiki/Screenshot%202024-04-26%20170759.png)
 ### Data Gathering
 ### Pre-Processing of Data
 
