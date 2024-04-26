@@ -373,7 +373,7 @@ Each of these dashboard tools have different pros and cons to consider, based on
 
 If the sensitive and private data is of concern, you can consider building a custom dashboard with authentication and encryption implemented.
 
-## Reference Links
+## References
 Avery, A. (2023, September 21). Notitia blog: Data Visualisation: How to select the right graph. Notitia Blog | Data Visualisation: How to select the right graph. https://www.notitia.com.au/post/data-visualisation-how-to-select-the-right-graph-chart-or-table 
 
 
