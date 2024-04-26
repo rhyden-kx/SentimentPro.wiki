@@ -333,19 +333,20 @@ You can also exploring seeding your LDA model, to turn fully-unsupervized traini
 
 ## Displaying Data: Purposeful visualizations [Eg. Time series for trend analysis]
 You should understand the business objectives and the purpose of wanting to display the particular data. Use the chart below to aid in your decision making process:
+![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/visualisation%20chart.png)
 
 When displaying displays, be aware of certain fallacies that can lead to misrepresentation of data:
-Correlation vs. Causation: Just because two things are related (correlated) doesn't mean that one causes the other. For example, ice cream sales and drowning deaths are correlated because both happen more in summer, but eating ice cream doesn't cause drowning.
-Simpson's Paradox: This occurs when a trend appears in different groups of data but disappears or reverses when these groups are combined. It's important to look at data both as a whole and break it down into smaller parts to avoid misinterpretation.
-Data Dredging (or Cherry-Picking): This occurs when someone looks at many different variables until they find one that shows a significant result, without pre-specifying which variable they would analyze. It's important to define your intended outcome before analyzing data to avoid this bias.
-False Correlation: This is when two variables appear to be related, but there's no real connection between them. For example, there might be a correlation between the number of storks and the number of babies born in a country, but storks don't deliver babies.
+1. Correlation vs. Causation: Just because two things are related (correlated) doesn't mean that one causes the other. For example, ice cream sales and drowning deaths are correlated because both happen more in summer, but eating ice cream doesn't cause drowning.
+2. Simpson's Paradox: This occurs when a trend appears in different groups of data but disappears or reverses when these groups are combined. It's important to look at data both as a whole and break it down into smaller parts to avoid misinterpretation.
+3. Data Dredging (or Cherry-Picking): This occurs when someone looks at many different variables until they find one that shows a significant result, without pre-specifying which variable they would analyze. It's important to define your intended outcome before analyzing data to avoid this bias.
+4. False Correlation: This is when two variables appear to be related, but there's no real connection between them. For example, there might be a correlation between the number of storks and the number of babies born in a country, but storks don't deliver babies.
 
 Lastly, visualisations should enhance user experience through practices of designing an effective user interface:
-Clarity and Simplicity: Clear and simple visualizations help users quickly grasp the information without confusion. Avoid clutter and unnecessary complexity.
-Consistency: Consistent design elements such as colors, fonts, and layouts across the dashboard create a cohesive and familiar experience for users, making it easier for them to navigate and understand the data.
-User-Centered Design: Design the dashboard based on the needs and preferences of the users. Understand their goals and tasks to create a dashboard that meets their requirements effectively.
-Interactive Elements: Incorporate interactive elements such as filters, drill-down options, and tooltips to allow users to explore the data and gain deeper insights based on their interests.
-Testing and Iteration: Regularly test the dashboard with users to identify usability issues and gather feedback for improvement. Iterate on the design based on user feedback to enhance the overall UI/UX.
+1. Clarity and Simplicity: Clear and simple visualizations help users quickly grasp the information without confusion. Avoid clutter and unnecessary complexity.
+2. Consistency: Consistent design elements such as colors, fonts, and layouts across the dashboard create a cohesive and familiar experience for users, making it easier for them to navigate and understand the data.
+3. User-Centered Design: Design the dashboard based on the needs and preferences of the users. Understand their goals and tasks to create a dashboard that meets their requirements effectively.
+4. Interactive Elements: Incorporate interactive elements such as filters, drill-down options, and tooltips to allow users to explore the data and gain deeper insights based on their interests.
+5. Testing and Iteration: Regularly test the dashboard with users to identify usability issues and gather feedback for improvement. Iterate on the design based on user feedback to enhance the overall UI/UX.
 
 ## Choosing interface software
 Check with your client for their preferred data visualization tools. Some commonly used interface today includes Tableau and Power BI.
