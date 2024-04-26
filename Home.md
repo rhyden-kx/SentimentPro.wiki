@@ -213,7 +213,7 @@ print(lda.print_topics(num_topics=3, num_words=3))
 Supervised models are trained on very large corpora of labelled data. An example of a supervised model for NLP is logistic regression. Given a large dataset of reviews with a binary labelled sentiment, a train test split is first done. The train and test text data are then transformed into numerical features. The logistic regression model is then trained using the training data and the corresponding target sentiment. The model would learn the relationship between the transformed features and the target sentiments. After training, the model can predict on unseen text data. Accuracy can be measured by fitting the model with the transformed test text data to predict the sentiment and comparing the result with the true sentiment from the test data. Other supervised models include Naive Bayes classification and Random Forest classification.
 
 #### Unsupervised models
-Unsupervised Models do not require labelled data, but rather, they learn on their own to extract crucial patterns of the text data. For example, SentiWordNet and VADER are rule-based unsupervised models. 
+Unsupervised Models do not require labelled data, but rather, they learn on their own to extract crucial patterns of the text data. For example, SentiWordNet and VADER are rule-based unsupervised models ([Kim, 2023](https://srish6.medium.com/sentiment-analysis-using-the-sentiwordnet-lexicon-1a3d8d856a10)). Given unlabelled text, these models are able to determine and classify the sentiment according to the lexical dictionaries and underlying text structure and patterns. Unsupervised methods are useful as labelled data are scarce.
  
 
 ### General case studies (brief) of how NLP used in real-world application in product management
@@ -366,11 +366,14 @@ If the sensitive and private data is of concern, you can consider building a cus
 ## Reference Links
 Avery, A. (2023, September 21). Notitia blog: Data Visualisation: How to select the right graph. Notitia Blog | Data Visualisation: How to select the right graph. https://www.notitia.com.au/post/data-visualisation-how-to-select-the-right-graph-chart-or-table 
 
+
 De Silva, M. (2023, August 29). Preprocessing steps for Natural Language Processing (NLP): A beginner’s guide. Medium. https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9 
 
 Grigoryan, K., Fichtler, T., Schreiner, N., Rabe, M., Panzner, M., Kühn, A., Dumitrescu, R., & Koldewey, C. (2023). Data-driven product management: A Practitioner-Driven Research Agenda. Procedia CIRP, 119, 290–295. https://doi.org/10.1016/j.procir.2023.03.099 
 
 Khurana, D., Koli, A., Khatter, K., & Singh, S. (2022). Natural language processing: State of the art, current trends and challenges. Multimedia Tools and Applications, 82(3), 3713–3744. https://doi.org/10.1007/s11042-022-13428-4 
+
+Kim, C. (2023, January 5). Unsupervised sentiment analyis with sentiwordnet and vader in python. Medium. https://medium.com/@chyun55555/unsupervised-sentiment-analyis-with-sentiwordnet-and-vader-in-python-a519660198be
 
 Pykes, K. (2023, October 19). What is Topic Modeling? An Introduction With Examples. Datacamp. https://www.datacamp.com/tutorial/what-is-topic-modeling
 
