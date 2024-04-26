@@ -235,8 +235,19 @@ https://github.com/rhyden-kx/SentimentPro/tree/main
 ### Milestone plan/timeline + Task allocation (frontend does interface & dockerisation backend modeling) [look at BRD]
 ### Data Gathering
 ### Pre-Processing of Data
+
+For the purpose of LDA modelling, creating the dictionary and corpus is essential after cleaning the data (tokenisation etc):
+
+1. Dictionary Creation: The first step is to create a dictionary that maps each unique word in the cleaned data to a unique numerical identifier. Gensim's corpora. A dictionary class can be utilised for this task.
+
+2. Once the dictionary is created, the next step is to generate the corpus. The corpus is a collection of documents represented in bag-of-words format, where each document is represented as a list of tuples containing word IDs and their corresponding frequencies. This can be achieved using the doc2bow() function provided by Gensim.
+
+By creating the dictionary and corpus, we transform the cleaned textual data into a format suitable for LDA modelling, enabling the extraction of meaningful topics from the corpus.
+
 ### Training & Running models
 ### LDA
+Our topic modelling model employed Latent Dirichlet Allocation (LDA) using the Mallet implementation, leveraging Gensim's wrapper package for efficient processing. After preprocessing the App Store review corpus, the model identified ten distinct topics. Each topic was labelled based on the dominant themes extracted, including 'App Responsiveness,' 'Money Growth (Interest Rates),' 'Customer Services,' and others. This analysis provided valuable insights into prevalent sentiments and themes expressed by users, empowering strategic decision-making for app developers and stakeholders within GXS Bank. The model's output serves as a foundation for understanding customer feedback trends, guiding product improvements, and enhancing overall user experience.
+
 ### Vader
 ## Outcomes & Results 
 ## How to visualize results?
@@ -278,6 +289,10 @@ Review rater has two input options.
 
 ## Testing & Evaluation
 ### Accuracy of models
+
+1. In NLP, assessing the accuracy of topic modelling algorithms like Latent Dirichlet Allocation (LDA) is crucial for ensuring the quality of generated topics. One common method for evaluating LDA models is by calculating coherence scores. Coherence scores measure the degree of semantic coherence among the top words within each topic. A higher coherence score indicates that the words in a topic are more semantically related and thus, the topic is more interpretable. By leveraging coherence scores, NLP practitioners can quantitatively assess the performance of their LDA models and refine parameters for optimal topic extraction. This evaluation metric is particularly valuable for understanding the thematic coherence and interpretability of topics extracted from large textual datasets, aiding in tasks such as sentiment analysis
+
+
 ### User feedback for interface [aiko]
 ## Best Practices 
 ### Other libraries they can try (LDA, sentiment, GenAi)
