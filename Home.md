@@ -214,8 +214,20 @@ print(lda.print_topics(num_topics=3, num_words=3))
 #### Semi-Supervised Models: ??
 
 ### General case studies (brief) of how NLP used in real-world application in product management
+NLP allows product managers to make use of user-generated text data such as reviews, feedback, comments, and support inquiries. They can then use this data to  identify suitable improvements to their product or features. NLP also enables the processing and analysis of unstructured text data, rendering it a valuable asset for tasks such as market research, competitive analysis, and trend monitoring.
+
 ### Topic Modelling & it’s relation to product management
+Customer service departments can employ topic modelling to categorise and prioritise customer support tickets. By clustering tickets into topics such as "billing issues," "technical support," or "product feedback," support teams can efficiently allocate resources and respond to customer inquiries more effectively. This can help in creating more efficient self-service options or directing customer inquiries to the most appropriate responders. Additionally, in product management, topic modelling might be used to understand customer opinions and experiences by analysing product reviews and feedback, allowing companies to pinpoint areas for improvement or enhancement.
+
+Moreover, companies in content creation and marketing might apply topic modelling to curate and generate content that better aligns with user interests or current trends. This can include automated tagging of content or routing information to relevant departments, like directing billing-related inquiries to the accounting team.
+
+Companies can also use topic modelling to analyse large volumes of textual data, such as social media conversations, reviews, and forum discussions, to identify emerging trends and consumer preferences. By extracting latent topics from unstructured text, analysts can gain valuable insights into market dynamics and consumer behaviour.
+
 ### NPS Scoring & it’s relation to product management
+Companies utilise NLP techniques to analyse the textual comments provided by customers in NPS surveys. Apple, Airbnb and Amazon are all companies that are known to use NPS scoring as they rely heavily on customer satisfaction to maintain their reputation and growth. Product managers can extract valuable insights from sentiment analysis of NPS feedback to understand customer perceptions of specific product features, identify pain points, and prioritise product improvements accordingly. 
+
+NLP-powered systems integrate NPS feedback with other sources of customer feedback, such as social media mentions, reviews, and support tickets. By aggregating and consolidating diverse sources of customer feedback, product managers gain a holistic view of customer sentiment and preferences. This integrated approach allows for more comprehensive analysis and enables product managers to make informed decisions about product strategy and development.
+
 ## Case Study: SentimentPro (Our Product)
 ### Link to git & tech report
 https://github.com/rhyden-kx/SentimentPro/tree/main
