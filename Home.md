@@ -236,8 +236,8 @@ NLP-powered systems integrate NPS feedback with other sources of customer feedba
 <img width="354" alt="Screenshot 2024-04-26 at 6 57 15 PM" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/e6fe76f7-4eee-4a60-9d98-d4b00ae4f00b">
 
 ### Link to SentimentPro Repository & Technical report
-[SentimentPro Github]https://github.com/rhyden-kx/SentimentPro/tree/main
-[SentimentPro Technical Report]https://docs.google.com/document/d/18U_5O1MlJ_fYsuw4uG6OP9G5r6AiaGz79PiHJDDFejc/edit?usp=sharing
+[SentimentPro Github](https://github.com/rhyden-kx/SentimentPro/tree/main)
+[SentimentPro Technical Report](https://docs.google.com/document/d/18U_5O1MlJ_fYsuw4uG6OP9G5r6AiaGz79PiHJDDFejc/edit?usp=sharing)
 ### Project Objectives
 * Objective 1: To evaluate customers’ sentiments towards GXS’ services and products for future development.
 * Objective 2: Comparing GXS service and product quality with other companies in the market. 
