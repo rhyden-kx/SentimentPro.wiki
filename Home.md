@@ -252,6 +252,8 @@ Our topic modelling model employed Latent Dirichlet Allocation (LDA) using the M
 ## Outcomes & Results 
 ## How to visualize results?
 ### Dashboard
+The dashboard is divided into several sections for easy navigation and understanding. At the side below the SentimentPro logo is the navigation bar, which contains links to different pages of the dashboard, such as NPS, Trends, Review Rater and Credits. By clicking on the different tabs, you will be brought to the respective pages.
+
 ### Graphs
 After reaching the dashboard page, you may interact with the various data visualization available.
 You may zoom in by dragging a portion of the plotly graphs. 
@@ -293,7 +295,16 @@ Review rater has two input options.
 1. In NLP, assessing the accuracy of topic modelling algorithms like Latent Dirichlet Allocation (LDA) is crucial for ensuring the quality of generated topics. One common method for evaluating LDA models is by calculating coherence scores. Coherence scores measure the degree of semantic coherence among the top words within each topic. A higher coherence score indicates that the words in a topic are more semantically related and thus, the topic is more interpretable. By leveraging coherence scores, NLP practitioners can quantitatively assess the performance of their LDA models and refine parameters for optimal topic extraction. This evaluation metric is particularly valuable for understanding the thematic coherence and interpretability of topics extracted from large textual datasets, aiding in tasks such as sentiment analysis
 
 
-### User feedback for interface [aiko]
+### User feedback for interface
+
+Our dashboard underwent 3 rounds of evaluations and revisions. For each round, we tested our actual dashboard with different groups of users. 
+
+Using the first version, a consultation was held with Professor Sergio to determine the best type of visualisations to display our data based on the business objective. Changes were made to develop a second version. 
+
+The second version was tested with 5 random students via blind and contextual testing. For blind testing, participants were tasked to use the dashboard without prior knowledge of the context of SentimentPro in order to assess the dashboard's intuitiveness and usability. For contextual testing, participants were given a demonstration and explanation of the different features of the dashboard. After these 2 tests, they were made to answer a series of questions regarding the UI/UX of the dashboard and how effective the visualisations were. Based on our observations and the feedback received, we came up with the final version. 
+
+The final product had minor refinement from our intended mockup. The product was assessed by a business representative to validate the success of the dashboard in meeting the company’s business objectives.
+
 ## Best Practices 
 ### Other libraries they can try (LDA, sentiment, GenAi)
 LDA
@@ -321,6 +332,21 @@ GenAI
 You can also exploring seeding your LDA model, to turn fully-unsupervized training method into a semi-supervized training method. To do so topics are predefined with a few "seed" words. You may refer to an article by [Vanguarde (2022)](https://www.kaggle.com/code/vanguarde/guided-lda-light-eda-semi-supervised-tm#Table-of-Content) for a detailed tutorial with code examples.
 
 ## Displaying Data: Purposeful visualizations [Eg. Time series for trend analysis]
+You should understand the business objectives and the purpose of wanting to display the particular data. Use the chart below to aid in your decision making process:
+
+When displaying displays, be aware of certain fallacies that can lead to misrepresentation of data:
+Correlation vs. Causation: Just because two things are related (correlated) doesn't mean that one causes the other. For example, ice cream sales and drowning deaths are correlated because both happen more in summer, but eating ice cream doesn't cause drowning.
+Simpson's Paradox: This occurs when a trend appears in different groups of data but disappears or reverses when these groups are combined. It's important to look at data both as a whole and break it down into smaller parts to avoid misinterpretation.
+Data Dredging (or Cherry-Picking): This occurs when someone looks at many different variables until they find one that shows a significant result, without pre-specifying which variable they would analyze. It's important to define your intended outcome before analyzing data to avoid this bias.
+False Correlation: This is when two variables appear to be related, but there's no real connection between them. For example, there might be a correlation between the number of storks and the number of babies born in a country, but storks don't deliver babies.
+
+Lastly, visualisations should enhance user experience through practices of designing an effective user interface:
+Clarity and Simplicity: Clear and simple visualizations help users quickly grasp the information without confusion. Avoid clutter and unnecessary complexity.
+Consistency: Consistent design elements such as colors, fonts, and layouts across the dashboard create a cohesive and familiar experience for users, making it easier for them to navigate and understand the data.
+User-Centered Design: Design the dashboard based on the needs and preferences of the users. Understand their goals and tasks to create a dashboard that meets their requirements effectively.
+Interactive Elements: Incorporate interactive elements such as filters, drill-down options, and tooltips to allow users to explore the data and gain deeper insights based on their interests.
+Testing and Iteration: Regularly test the dashboard with users to identify usability issues and gather feedback for improvement. Iterate on the design based on user feedback to enhance the overall UI/UX.
+
 ## Choosing interface software
 Check with your client for their preferred data visualization tools. Some commonly used interface today includes Tableau and Power BI.
 ![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/dashboards%20tools.png)
