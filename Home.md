@@ -265,8 +265,7 @@ The positive, negative and neutral scores add up to 1 as they represent the rati
 In order to obtain a Net Promoter Score(NPS) that runs from 0 to 10, we focused on the compound score and mapped it to the corresponding NPS by dividing the compound score into intervals of 2/11. With the mapped NPS, we then classified the reviews as either Promoters, Detractors or Passives. NPS of 0-6 are Detractors, 7-8 are Passives and 9-10 are Promoters.
 Overall NPS by topic or subtopic is  ((Promoter count-Detractor count) / Total count) x 100. With this score that ranges from -100 to +100, it provides an overview of the general sentiment on GXS Bank.
 
-## Outcomes & Results 
-## How to visualize results?
+## Visualising Results and Insights 
 ### Dashboard
 The dashboard is divided into several sections for easy navigation and understanding. At the side below the SentimentPro logo is the navigation bar, which contains links to different pages of the dashboard, such as NPS, Trends, Review Rater and Credits. By clicking on the different tabs, you will be brought to the respective pages.
 
