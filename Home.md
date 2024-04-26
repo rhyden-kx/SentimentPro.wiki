@@ -369,9 +369,9 @@ Lastly, visualisations should enhance user experience through practices of desig
 Check with your client for their preferred data visualization tools. Some commonly used interface today includes Tableau and Power BI.
 ![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/dashboards%20tools.png)
 
-Each of these dashboard tools have different pros and cons to consider, based on prices, database support capabilities, data visualization capabilities, ease of use and requirement of coding knowledge.
+Each of these dashboard tools has different pros and cons to consider, based on prices, database support capabilities, data visualization capabilities, ease of use and requirement of coding knowledge.
 
-If the sensitive and private data is of concern, you can consider building a custom dashboard with authentication and encryption implemented.
+If sensitive and private data is of concern, you can consider building a custom dashboard with authentication and encryption implemented.
 
 ## References
 Avery, A. (2023, September 21). Notitia blog: Data Visualisation: How to select the right graph. Notitia Blog | Data Visualisation: How to select the right graph. https://www.notitia.com.au/post/data-visualisation-how-to-select-the-right-graph-chart-or-table 
