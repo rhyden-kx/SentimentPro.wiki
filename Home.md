@@ -349,7 +349,7 @@ GenAI
 You can also exploring seeding your LDA model, to turn fully-unsupervized training method into a semi-supervized training method. To do so topics are predefined with a few "seed" words. You may refer to an article by [Vanguarde (2022)](https://www.kaggle.com/code/vanguarde/guided-lda-light-eda-semi-supervised-tm#Table-of-Content) for a detailed tutorial with code examples.
 
 ## Displaying Data: Purposeful visualizations
-You should understand the business objectives and the purpose of wanting to display the particular data. Use the chart below to aid in your decision making process:
+You should understand the business objectives and the purpose of wanting to display the particular data. Use the chart ([Avery, 2023](https://www.notitia.com.au/post/data-visualisation-how-to-select-the-right-graph-chart-or-table)) below to aid in your decision making process:
 ![](https://github.com/rhyden-kx/SentimentPro/blob/main/data/screenshots/visualisation%20chart.png)
 
 When displaying displays, be aware of certain fallacies that can lead to misrepresentation of data:
