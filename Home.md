@@ -235,8 +235,9 @@ NLP-powered systems integrate NPS feedback with other sources of customer feedba
 
 <img width="354" alt="Screenshot 2024-04-26 at 6 57 15 PM" src="https://github.com/rhyden-kx/SentimentPro/assets/156909793/e6fe76f7-4eee-4a60-9d98-d4b00ae4f00b">
 
-### Link to git & tech report
-https://github.com/rhyden-kx/SentimentPro/tree/main
+### Link to SentimentPro Repository & Technical report
+[SentimentPro Github]https://github.com/rhyden-kx/SentimentPro/tree/main
+[SentimentPro Technical Report]https://docs.google.com/document/d/18U_5O1MlJ_fYsuw4uG6OP9G5r6AiaGz79PiHJDDFejc/edit?usp=sharing
 ### Project Objectives
 * Objective 1: To evaluate customers’ sentiments towards GXS’ services and products for future development.
 * Objective 2: Comparing GXS service and product quality with other companies in the market. 
@@ -264,6 +265,11 @@ By passing our processed reviews that have already been split into topics and su
 The positive, negative and neutral scores add up to 1 as they represent the ratio of the text that falls into that sentiment category. The compound score runs from -1 to 1 where -1 represents most negative sentiment and +1 represents most positive sentiment. 
 In order to obtain a Net Promoter Score(NPS) that runs from 0 to 10, we focused on the compound score and mapped it to the corresponding NPS by dividing the compound score into intervals of 2/11. With the mapped NPS, we then classified the reviews as either Promoters, Detractors or Passives. NPS of 0-6 are Detractors, 7-8 are Passives and 9-10 are Promoters.
 Overall NPS by topic or subtopic is  ((Promoter count-Detractor count) / Total count) x 100. With this score that ranges from -100 to +100, it provides an overview of the general sentiment on GXS Bank.
+
+###
+We utilised h2oGPTe for part of the project, specifically its extract_data function. 
+h2oGPTe, an open-source expert question-answering AI system developed by H2O.ai, and offers many functions such as sentiment analysis, data extraction, and summarisation.
+h2oGPTe facilitates our project by helping us summarise a chunk of reviews and output potential improvements that could be made to the application. Similarly, h2oGPTe is capable of identifying subtopics within the given list of reviews.
 
 ## Visualising Results and Insights 
 ### Dashboard
@@ -310,6 +316,8 @@ Review rater has two input options.
 1. In NLP, assessing the accuracy of topic modelling algorithms like Latent Dirichlet Allocation (LDA) is crucial for ensuring the quality of generated topics. One common method for evaluating LDA models is by calculating coherence scores. Coherence scores measure the degree of semantic coherence among the top words within each topic. A higher coherence score indicates that the words in a topic are more semantically related and thus, the topic is more interpretable. By leveraging coherence scores, NLP practitioners can quantitatively assess the performance of their LDA models and refine parameters for optimal topic extraction. This evaluation metric is particularly valuable for understanding the thematic coherence and interpretability of topics extracted from large textual datasets, aiding in tasks such as sentiment analysis
 
 2. To assess accuracy of our sentiment analysis, we compared the output of VADER with the original customer ratings. Every review has a star rating by the user that can range from 1 to 5. We took these ratings as the baseline to test the accuracy. The star ratings are mapped where 1-3 as Detractor, 4 as Passive and 5 as Promoter as we try to align it with the original NPS scale.  We defined accuracy to be the percentage of reviews whose star ratings match the sentiment produced using NPS. Based on this method, the accuracy we got was 64.1%.
+
+3. While subjective, human evaluation was used to assess the accuracy and quality of h2oGPTe output. From our observation, the h2oGPTe model exhibits a relatively high accuracy in summarising the reviews. However, there may be cases of hallucinations when there are too few reviews for it to analyse. As for subtopic identification, h2oGPTe seemed to be capable of accurately identifying the suitable subtopic each review falls under. There will be cases where it is unable to classify the reviews and hence categorises them as ‘Others’ instead.
 
 
 ### User feedback for interface
