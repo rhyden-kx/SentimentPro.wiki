@@ -8,7 +8,7 @@ One common usage of NLP and machine learning is for Sentiment Analysis, that is 
 ## Relevance of NLP in product management
 There has been an exponential increase in the amount of data being stored, especially with regards to product management. Digitalization of product management has been pushed as a beneficial method of monitoring products to decrease complexities in organising and management ([Grigoryan et al., 2023](https://doi.org/10.1016/j.procir.2023.03.099)).
 
-Such movements have led to customer feedback being digitised, in the form of reviews. Reviews are commonplace in many distribution platforms, as a method for consumers to share their opinions about a particular product. Typically reviews include both text feedback, as well as a star rating (usually on a scale of 1-5), and are critical in tracking consumer needs and feelings. 
+Such movements have led to customer feedback being digitised, in the form of reviews. Reviews are commonplace in many distribution platforms, as a method for consumers to share their opinions about a particular product. Typically, reviews include both text feedback, as well as a star rating (usually on a scale of 1-5), and are critical in tracking consumer needs and feelings. 
 
 Sentiment Analysis is thus largely beneficial in automating the analysis process of text-based reviews and providing summaries of the reviews as well as sentiment scores. Utilising the NLP methods mentioned earlier such as text summarization, product managers can harness machine learning to generate insight reports about their product given all the reviews, and thus make more data-driven decisions. Not only does this speed up the process, it also directly provides feedback to managers about their product without needing to trawl through large chunks of data.
 ## Common Preprocessing Steps for NLP
@@ -19,7 +19,7 @@ Converting text to lowercase since python is a case sensitive programing languag
 df = df.applymap(lambda x: x.lower() if isinstance(x, str) else x)
 ```
 
-Removing remove non-word and non-whitespace characters:
+Removing non-word and non-whitespace characters:
 ```
 df = df.replace(to_replace=r'[^\w\s]', value='', regex=True)	
 ```
