@@ -209,9 +209,7 @@ print(lda.print_topics(num_topics=3, num_words=3))
 
 
 ### Sentiment classification
-#### Supervised Models: Decision Tree
-#### Unsupervised Models: KNN?
-#### Semi-Supervised Models: ??
+Supervised models for NLP are trained on very large corpora of labelled data. An example of a supervised model for NLP is logistic regression. Given a large dataset of reviews with a binary labelled sentiment, a train test split is first done. The train and test text data are then transformed into numerical features. The logistic regression model is then trained using the training data and the corresponding target sentiment. The model would learn the relationship between the transformed features and the target sentiments. After training, the model can predict on unseen text data. Accuracy can be measured by fitting the model with the transformed test text data to predict the sentiment and comparing the result with the true sentiment from the test data. 
 
 ### General case studies (brief) of how NLP used in real-world application in product management
 NLP allows product managers to make use of user-generated text data such as reviews, feedback, comments, and support inquiries. They can then use this data to  identify suitable improvements to their product or features. NLP also enables the processing and analysis of unstructured text data, rendering it a valuable asset for tasks such as market research, competitive analysis, and trend monitoring.
