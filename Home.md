@@ -357,6 +357,8 @@ Each of these dashboard tools have different pros and cons to consider, based on
 If the sensitive and private data is of concern, you can consider building a custom dashboard with authentication and encryption implemented.
 
 ## Reference Links
+Avery, A. (2023, September 21). Notitia blog: Data Visualisation: How to select the right graph. Notitia Blog | Data Visualisation: How to select the right graph. https://www.notitia.com.au/post/data-visualisation-how-to-select-the-right-graph-chart-or-table 
+
 De Silva, M. (2023, August 29). Preprocessing steps for Natural Language Processing (NLP): A beginner’s guide. Medium. https://medium.com/@maleeshadesilva21/preprocessing-steps-for-natural-language-processing-nlp-a-beginners-guide-d6d9bf7689c9 
 
 Grigoryan, K., Fichtler, T., Schreiner, N., Rabe, M., Panzner, M., Kühn, A., Dumitrescu, R., & Koldewey, C. (2023). Data-driven product management: A Practitioner-Driven Research Agenda. Procedia CIRP, 119, 290–295. https://doi.org/10.1016/j.procir.2023.03.099 
